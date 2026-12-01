@@ -4,12 +4,6 @@
 
 An Android app for medical reps to organize their daily work: doctors, clinics, schedules, visits and follow-ups. Arabic-first (right-to-left) interface, works offline, your data stays on your phone.
 
-<p align="center">
-  <img src="assets/add-doctor.png" width="260" alt="Add doctor form">
-  &nbsp;&nbsp;
-  <img src="assets/doctor-schedule.png" width="260" alt="Doctor availability schedule">
-</p>
-
 ## Features
 
 - **Doctors and centers:** specialty, region, several phone numbers, several centers per doctor, and working-day time slots for each.
